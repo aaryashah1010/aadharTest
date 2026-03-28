@@ -1,0 +1,7 @@
+PyMuPDF>=1.24
+PyQt5>=5.15
+numpy>=1.24
+opencv-python>=4.8
+easyocr>=1.7
+pytest>=8.0
+pytest-mock>=3.12
